@@ -39,29 +39,4 @@ If a person an officer wishes to search is within the facility, here after refer
 ══════════════════════════════════════════
 [color=#aaaaaa]This document is not valid unless stamped by a judge
 This form follows SolGov Law §3-1.1
-Those who abuse granted permission can be fined up to 5000 credits, and will face criminal charges.[/color][color=#374F6B]█▄▄▄▄█ [/color]          [head=2]Facility Search Warrant[/head]
-[color=#374F6B]█▀░░▀█ [/color]
-[color=#374F6B]▀█▄▄█▀ [/color]          SolGov | SG-423-LE
-───────────────────────────────────────
-
-
-This document is considered an offical legal document, and failure to follow the conditions outlined in this document does constitue fraud and conspiricy to commit afformentoned fruad.
-
-───────────────────────────────────────
-
-[bold]
-Ship deed granted:[/bold]
- SHIP NAME
-
-[bold]
-Ship owner:[/bold]
- SHIP OWNER
-
-[bold]
-Salvage or Repair:[/bold]
-\[  ] Repair
-\[  ] Salvage
-
-[bold]Conditions:[/bold]
-"summary here"
-‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+Those who abuse granted permission can be fined up to 5000 credits, and will face criminal charges.
