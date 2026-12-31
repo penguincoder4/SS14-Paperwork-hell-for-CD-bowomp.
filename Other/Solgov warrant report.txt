@@ -1,0 +1,26 @@
+[color=#374F6B]█▄▄▄▄█ [/color]          [head=2]Warrant Report[/head]
+[color=#374F6B]█▀░░▀█ [/color]
+[color=#374F6B]▀█▄▄█▀ [/color]         SolGov | SG-355-LE-R
+───────────────────────────────────────
+[color=#aaaaaa]All information on this document is factual as far as the requesting officer is aware.[/color]
+
+[bold]Name and Role of requesting Officer:[/bold]
+    [color=#002AAF]"Windlorv V. Blrvian, Area CO, Captain"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+[bold]Name and Role of enforcing Officer:[/bold]
+    [color=#002AAF]"Lucy Windstorm, detective-corporal"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+══════════════════════════════════════════
+
+[bold]Warrant Number:
+[/bold]
+    [color=#002AAF]"00433521-DS"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+[bold]Warrant Approver:[/bold]
+    [color=#002AAF]"Egglo Mergiv"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+[bold]Events of Warrant:[/bold]
+    [color=#002AAF]"Example Paragraph"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+══════════════════════════════════════════
+
