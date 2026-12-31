@@ -1,5 +1,46 @@
 [color=#374F6B]█▄▄▄▄█ [/color]          [head=2]Facility Search Warrant[/head]
 [color=#374F6B]█▀░░▀█ [/color]
+[color=#374F6B]▀█▄▄█▀ [/color]          SolGov
+ | SG-423-LE
+───────────────────────────────────────
+[color=red][bold]This warrant must be approved and stamped by a Judge[/bold][/color]
+[color=#aaaaaa]All information on this document is factual as far as the requesting officer is aware.[/color]
+
+
+[bold]Name and Role of requesting Officer:[/bold]
+    [color=#002AAF]"example name"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+[bold]Name and Role of enforcing Officer:[/bold]
+    [color=#002AAF]"example name"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+══════════════════════════════════════════
+
+[bold]Warrant Reason:
+[/bold]
+    [color=#002AAF]"Sample Reason"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+[bold]Warrant Facility Target:
+[/bold]
+    [color=#002AAF] [/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+[bold]Warrant Number:
+[/bold]
+    [color=#002AAF]"Example Number"[/color]
+  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+
+[bold]Additional Clauses[/bold]
+If illegal items are found to be in the possession of the searched facility they will be confiscated and the individual or individuals responsible may be detained at the officers discretion. [bold]Legal items must be returned after a search.[/bold]
+
+Personel located in the facility to be searched, may be searched with officer discression for any reason whatsoever and are to have the automatic personel search warrant in SolGov SG-420-LE-A applied for clauses, these searches are automatically approved by this warrant.
+
+The facility to be searched must provide GalPol with an ID to the entire facility, or will otherwise face damages.
+
+If a person an officer wishes to search is within the facility, here after refered to as the accused, is informed of the intent to search, [italic]AND complying with a search will not endanger those within the facility[/italic] it is up to Officer discression to charge the accused with failure to comply. If the accused has not been informed of the intent to search within a reasonable timeframe to appear for it to be enacted, they may appeal this charge to the commanding officer of the enacting officer('s), or a judge.
+══════════════════════════════════════════
+[color=#aaaaaa]This document is not valid unless stamped by a judge
+This form follows SolGov Law §3-1.1
+Those who abuse granted permission can be fined up to 5000 credits, and will face criminal charges.[/color][color=#374F6B]█▄▄▄▄█ [/color]          [head=2]Facility Search Warrant[/head]
+[color=#374F6B]█▀░░▀█ [/color]
 [color=#374F6B]▀█▄▄█▀ [/color]          SolGov | SG-423-LE
 ───────────────────────────────────────
 
