@@ -1,7 +1,6 @@
 [color=#374F6B]█▄▄▄▄█ [/color]          [head=2]Facility Search Warrant[/head]
 [color=#374F6B]█▀░░▀█ [/color]
-[color=#374F6B]▀█▄▄█▀ [/color]          SolGov
- | SG-423-LE
+[color=#374F6B]▀█▄▄█▀ [/color]          SolGov | SG-423-LE
 ───────────────────────────────────────
 [color=red][bold]This warrant must be approved and stamped by a Judge[/bold][/color]
 [color=#aaaaaa]All information on this document is factual as far as the requesting officer is aware.[/color]
