@@ -5,7 +5,6 @@
 [color=red][bold]This warrant must be approved and stamped by a Judge[/bold][/color]
 [color=#aaaaaa]All information on this document is factual as far as the requesting officer is aware.[/color]
 
-
 [bold]Name and Role of requesting Officer:[/bold]
     [color=#002AAF]"example name"[/color]
   ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
